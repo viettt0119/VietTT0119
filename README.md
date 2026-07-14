@@ -4,7 +4,7 @@
 ---
 ## 🛠️ Skills
 - **Languages:** Python, C++
-- **Frameworks:** TensorFlow, PyTorch, Scikit-learn, Hugging Face, Langchain
+- **Frameworks:** TensorFlow, PyTorch, Scikit-learn, Hugging Face
 - **Tools:** Docker, Git, Jupyter
 
 ---
